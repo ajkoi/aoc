@@ -267,9 +267,3 @@ def p2(text):
             total += COST[ch] * (1 + r + 1000 * c)
         board.append(row)
     return total
-
-
-if __name__ == "__main__":
-    text = open(sys.argv[1]).read()
-    print(p1(text))
-    print(p2(text))
